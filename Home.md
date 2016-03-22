@@ -1,4 +1,4 @@
-[Meelearn](http://84.16.72.239/Meelarn/) est un application qui a pour but de fournir aux élèves du Classe Préparatoire (CP) à la Terminale, des jeux éducatifs interactifs touchant différentes matières telles que les mathématiques, le français, l'anglais, la physique, la chimie et les sciences naturelles. 
+[Meelearn](http://bit.ly/meelearn) est un application qui a pour but de fournir aux élèves du Classe Préparatoire (CP) à la Terminale, des jeux éducatifs interactifs touchant différentes matières telles que les mathématiques, le français, l'anglais, la physique, la chimie et les sciences naturelles. 
 
 ![](http://84.16.72.239/Meelarn/meelearn.png)
 
@@ -8,7 +8,7 @@
 #L'equipe
 * [Laurel GBENAFA] (http://github.com/SerialNoob) (<emclaurel@gmail.com>), Etudiant en Informatique à NIT Dakar, Game and Mobile Développeur
 * [Frederic GABA] (http://github.com/FritzEduard)  (<frederic.gaba@gmail.com>), Etudiant en Informatique à NIT Dakar, Game and Mobile Développeur 
-* [Florentio DE SOUZA] (http://github.com/FritzEduard) (<desouza.florentio@gmail.com>), Développeur à CONFEMEN Dakar, Web and Mobile Développeur
+* [Florentio DE SOUZA] (http://github.com/florentio) (<desouza.florentio@gmail.com>), Développeur à CONFEMEN Dakar, Web and Mobile Développeur
 
 ![](http://84.16.72.239/Meelarn/team.jpg)
 

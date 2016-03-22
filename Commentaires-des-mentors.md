@@ -7,4 +7,4 @@
 ### 6) Garder la meme experience utilisateur pour la validation des réponses et améliorer l'interactivité pour un meilleur apprentissage
     
 
-Merci aux mentors pour ces remarques constructives, nous en tirons plein de nouvelles idées et cela nous permet de parfaire MeeLearn
+Merci aux mentors pour ces remarques constructives, nous en avons tiré plein de nouvelles idées et cela nous permet de parfaire MeeLearn

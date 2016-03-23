@@ -29,7 +29,7 @@ MeeLearn est disponible pour les téléphones et tablettes Android [ici](http://
 * [Pitch en Français](https://docs.google.com/presentation/d/1vOjfWriI-jeLUrNmYdGKNOQa5Nsd2kijKp0xQHZbQrM)
 * [Pitch en Anglais](https://docs.google.com/presentation/d/1k78qEzVEYWw-5z8vH0JJ8-Znjss5lcJMQ652YTw73XE)
 
-#Screenshot
+#Screenshots
 ![](http://84.16.72.239/Meelarn/image0.png)
 ![](http://84.16.72.239/Meelarn/image1.png)
 ![](http://84.16.72.239/Meelarn/image2.png)

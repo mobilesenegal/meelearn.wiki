@@ -19,7 +19,7 @@ MeeLearn est une application qui a pour objectif de permettre à des apprenants 
 Les mini-jeux contenus dans l'application s'inspirent de concepts étudiés à l'école pour approfondir les acquis des élèves.
 Des thèmes de culture générale tels que le réchauffement climatique seront également disponibles en vidéos animées compréhensibles par tous surtout les enfants afin de le sensibiliser depuis le bas âge sur différentes thématiques.
 
-MeeLearn profite de l'attention que les jeunes apprenants apportés de nos jours aux jeux, aux téléphones, à la révolution technologique afin de les amener à aimer les mathématiques, la science, les langues, etc. Mieux, dans un environnement de divertissement, il pourra approfondir ses connaissances et améliorer ses résultats scolaires.
+MeeLearn profite de l'attention que les jeunes apprenants apportent de nos jours aux jeux, aux téléphones, à la révolution technologique afin de les amener à aimer les mathématiques, la science, les langues, etc. Mieux, dans un environnement de divertissement, il pourra approfondir ses connaissances et améliorer ses résultats scolaires.
 
 #Téléchargement de l'application
 MeeLearn est disponible pour les téléphones et tablettes Android [ici](http://bit.ly/meelearn)

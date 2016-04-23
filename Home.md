@@ -21,7 +21,7 @@ Les mini-jeux contenus dans l'application s'inspirent de concepts étudiés à l
 
 MeeLearn profite de l'attention que les jeunes apprenants apportent de nos jours aux jeux, aux téléphones, à la révolution technologique afin de les amener à aimer les mathématiques, la science, les langues, etc. Mieux, dans un environnement de divertissement, ils pourront approfondir leurs connaissances et améliorer leurs résultats scolaires.
 
-#Téléchargement de l'application 
+#Téléchargement de l'application sur Google Play
 MeeLearn est disponible pour les téléphones et tablettes Android [ici](http://bit.ly/meelearn)
 
  
